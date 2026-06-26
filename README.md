@@ -39,6 +39,7 @@ _Official resources_
 - [Effect-TS/effect](https://github.com/Effect-TS/effect) - The core Effect library
 - [tim-smart/effect-rx](https://github.com/tim-smart/effect-rx) - A reactive state management library for Effect
 - [rjdellecese/confect](https://github.com/rjdellecese/confect) - A framework that deeply integrates Effect with Convex
+- [tylerjrbuell/reactive-agents-ts](https://github.com/tylerjrbuell/reactive-agents-ts) - A type-safe AI agent framework built on Effect, with a 12-phase execution engine, 6 reasoning strategies, and MCP-native tool use
 
 ## Tools
 
